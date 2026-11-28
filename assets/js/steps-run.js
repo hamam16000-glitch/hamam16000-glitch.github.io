@@ -186,7 +186,66 @@
   "Contribution margin ratio = {0} ÷ {1} × 100 = {2}%.": "Razón de margen de contribución = {0} ÷ {1} × 100 = {2}%.",
   "Operating profit = {0} − {1} of fixed costs = {2}.": "Beneficio operativo = {0} − {1} de costos fijos = {2}.",
   "Break-even units = {0} ÷ {1} = {2}, rounded up to {3}.": "Unidades de equilibrio = {0} ÷ {1} = {2}, redondeado hacia arriba a {3}.",
-  "The contribution per unit is not positive, so no number of units reaches break-even.": "La contribución por unidad no es positiva, así que ningún número de unidades alcanza el equilibrio."
+  "The contribution per unit is not positive, so no number of units reaches break-even.": "La contribución por unidad no es positiva, así que ningún número de unidades alcanza el equilibrio.",
+  "Gross sale = sale price + shipping charged = {0} + {1} = {2}.": "Venta bruta = precio de venta + envío cobrado = {0} + {1} = {2}.",
+  "Final value fee = {0} × {1}% + {2} per order = {3}.": "Comisión por valor final = {0} × {1}% + {2} por pedido = {3}.",
+  "Promoted listing fee = {0} × {1}% = {2}.": "Comisión de anuncio promocionado = {0} × {1}% = {2}.",
+  "Total fees = {0} + {1} = {2}.": "Comisiones totales = {0} + {1} = {2}.",
+  "Net proceeds = {0} − {1} = {2}.": "Ingresos netos = {0} − {1} = {2}.",
+  "Order profit = {0} − {1} item cost − {2} shipping cost = {3}.": "Ganancia del pedido = {0} − {1} de costo del artículo − {2} de costo de envío = {3}.",
+  "Gross sale = item price + shipping charged = {0} + {1} = {2}.": "Venta bruta = precio del artículo + envío cobrado = {0} + {1} = {2}.",
+  "Platform fees = {0} × ({1}% + {2}%) + {3} fixed + {4} listing = {5}.": "Comisiones de la plataforma = {0} × ({1}% + {2}%) + {3} fijos + {4} de publicación = {5}.",
+  "Advertising fee = {0} × {1}% = {2}.": "Comisión de publicidad = {0} × {1}% = {2}.",
+  "Order profit = {0} − {1} product cost − {2} shipping cost = {3}.": "Ganancia del pedido = {0} − {1} de costo del producto − {2} de costo de envío = {3}.",
+  "Gross volume = {0} × {1} payments = {2}.": "Volumen bruto = {0} × {1} pagos = {2}.",
+  "Total fees = {0} × {1}% + {2} × {3} + {4} other = {5}.": "Comisiones totales = {0} × {1}% + {2} × {3} + {4} de otras = {5}.",
+  "Net received = {0} − {1} = {2}.": "Neto recibido = {0} − {1} = {2}.",
+  "Effective rate = {0} ÷ {1} × 100 = {2}%.": "Tasa efectiva = {0} ÷ {1} × 100 = {2}%.",
+  "Charge to net {0} per payment = ({0} + {1}) ÷ (1 − {2}%) = {3}.": "Cobro para recibir {0} netos por pago = ({0} + {1}) ÷ (1 − {2}%) = {3}.",
+  "Gross sales = {0} × {1} transactions = {2}.": "Ventas brutas = {0} × {1} transacciones = {2}.",
+  "Processing = {0} × {1}% + {2} × {3} = {4}.": "Procesamiento = {0} × {1}% + {2} × {3} = {4}.",
+  "Total fees = {0} processing + {1} software + {2} other = {3}.": "Comisiones totales = {0} de procesamiento + {1} de software + {2} de otras = {3}.",
+  "Net after fees = {0} − {1} = {2}.": "Neto tras comisiones = {0} − {1} = {2}.",
+  "Gross volume = {0} × {1} transactions = {2}.": "Volumen bruto = {0} × {1} transacciones = {2}.",
+  "Refund and dispute fees = {0} refunds × {1} + {2} disputes × {3} = {4}.": "Comisiones de reembolso y disputa = {0} reembolsos × {1} + {2} disputas × {3} = {4}.",
+  "Net received before refunded principal = {0} − {1} = {2}.": "Neto recibido antes del principal reembolsado = {0} − {1} = {2}.",
+  "Gross sale = {0} + {1} shipping charged = {2}.": "Venta bruta = {0} + {1} de envío cobrado = {2}.",
+  "Referral fee = {0} × {1}% = {2}.": "Comisión por referencia = {0} × {1}% = {2}.",
+  "Per-order fees = {0} + {1} + {2} = {3}.": "Comisiones por pedido = {0} + {1} + {2} = {3}.",
+  "Advertising = {0} × {1}% = {2}.": "Publicidad = {0} × {1}% = {2}.",
+  "Total fees = {0} + {1} + {2} = {3}.": "Comisiones totales = {0} + {1} + {2} = {3}.",
+  "Net proceeds before product cost = {0} − {1} = {2}.": "Ingresos netos antes del costo del producto = {0} − {1} = {2}.",
+  "Product cost = {0} × {1}% = {2}.": "Costo del producto = {0} × {1}% = {2}.",
+  "Payment and refund cost = {0} × ({1}% + {2}%) + {3} orders × {4} = {5}.": "Costo de pagos y reembolsos = {0} × ({1}% + {2}%) + {3} pedidos × {4} = {5}.",
+  "Contribution before ads = {0} − {1} − {2} = {3}.": "Contribución antes de anuncios = {0} − {1} − {2} = {3}.",
+  "Fixed monthly costs = {0} ads + {1} platform + {2} overhead = {3}.": "Costos fijos mensuales = {0} de anuncios + {1} de plataforma + {2} de gastos generales = {3}.",
+  "Net profit = {0} − {1} = {2}.": "Ganancia neta = {0} − {1} = {2}.",
+  "Net margin = {0} ÷ {1} × 100 = {2}%.": "Margen neto = {0} ÷ {1} × 100 = {2}%.",
+  "Break-even revenue = {0} ÷ ({1} ÷ {2}) = {3}.": "Ingresos de equilibrio = {0} ÷ ({1} ÷ {2}) = {3}.",
+  "Clicks = {0} ÷ {1} = {2}.": "Clics = {0} ÷ {1} = {2}.",
+  "Conversions = {0} × {1}% = {2}.": "Conversiones = {0} × {1}% = {2}.",
+  "Revenue = {0} × {1} = {2}, so ROAS = {2} ÷ {3} = {4}×.": "Ingresos = {0} × {1} = {2}, así que ROAS = {2} ÷ {3} = {4}×.",
+  "Contribution per conversion = {0} × {1}% − {2} = {3}.": "Contribución por conversión = {0} × {1}% − {2} = {3}.",
+  "Net profit = {0} × {1} − {2} − {3} overhead = {4}.": "Ganancia neta = {0} × {1} − {2} − {3} de costos generales = {4}.",
+  "ROI = {0} ÷ ({1} + {2}) × 100 = {3}%.": "ROI = {0} ÷ ({1} + {2}) × 100 = {3}%.",
+  "Break-even CPC = {0}% × {1} = {2}.": "CPC de equilibrio = {0}% × {1} = {2}.",
+  "Gross-margin dollars = {0} × {1}% = {2}.": "Dólares de margen bruto = {0} × {1}% = {2}.",
+  "Contribution per order = {0} − {1} payment − {2} fulfillment − {3} returns = {4}.": "Contribución por pedido = {0} − {1} de pago − {2} de cumplimiento − {3} de devoluciones = {4}.",
+  "Break-even ROAS = {0} ÷ {1} = {2}×.": "ROAS de equilibrio = {0} ÷ {1} = {2}×.",
+  "Break-even revenue = {0} × {1} = {2}, about {3} orders.": "Ingresos de equilibrio = {0} × {1} = {2}, unos {3} pedidos.",
+  "Maximum advertising cost per order = contribution = {0}.": "Costo publicitario máximo por pedido = contribución = {0}.",
+  "Clicks = {0} × {1} × {2} × {3}% = {4}.": "Clics = {0} × {1} × {2} × {3}% = {4}.",
+  "Revenue = {0} × {1} = {2}.": "Ingresos = {0} × {1} = {2}.",
+  "Gross profit = {0} × {1}% = {2}.": "Ganancia bruta = {0} × {1}% = {2}.",
+  "Campaign cost = {0} × {1} months = {2}.": "Costo de la campaña = {0} × {1} meses = {2}.",
+  "ROI = ({0} − {1}) ÷ {1} × 100 = {2}%.": "ROI = ({0} − {1}) ÷ {1} × 100 = {2}%.",
+  "Total investment = {0} × {1} months = {2}.": "Inversión total = {0} × {1} meses = {2}.",
+  "Conversions = {0} visits × {1} months × {2}% = {3}.": "Conversiones = {0} visitas × {1} meses × {2}% = {3}.",
+  "Total cost = {0} users × {1} × {2} months + {3} + {4} = {5}.": "Costo total = {0} usuarios × {1} × {2} meses + {3} + {4} = {5}.",
+  "Productivity value = {0} users × {1} hours × {2} months × {3} = {4}.": "Valor de productividad = {0} usuarios × {1} horas × {2} meses × {3} = {4}.",
+  "Gross profit from incremental revenue = {0} × {1}% = {2}.": "Ganancia bruta de ingresos incrementales = {0} × {1}% = {2}.",
+  "Net benefit = {0} + {1} − {2} = {3}.": "Beneficio neto = {0} + {1} − {2} = {3}.",
+  "ROI = {0} ÷ {1} × 100 = {2}%.": "ROI = {0} ÷ {1} × 100 = {2}%."
  },
  "zh-CN": {
   "Show the steps": "查看计算步骤",
@@ -368,7 +427,66 @@
   "Contribution margin ratio = {0} ÷ {1} × 100 = {2}%.": "边际贡献率 = {0} ÷ {1} × 100 = {2}%。",
   "Operating profit = {0} − {1} of fixed costs = {2}.": "营业利润 = {0} − 固定成本 {1} = {2}。",
   "Break-even units = {0} ÷ {1} = {2}, rounded up to {3}.": "盈亏平衡销量 = {0} ÷ {1} = {2}，向上取整为 {3}。",
-  "The contribution per unit is not positive, so no number of units reaches break-even.": "单位贡献不为正，因此任何销量都无法达到盈亏平衡。"
+  "The contribution per unit is not positive, so no number of units reaches break-even.": "单位贡献不为正，因此任何销量都无法达到盈亏平衡。",
+  "Gross sale = sale price + shipping charged = {0} + {1} = {2}.": "总销售额 = 售价 + 收取的运费 = {0} + {1} = {2}。",
+  "Final value fee = {0} × {1}% + {2} per order = {3}.": "成交费 = {0} × {1}% + 每单 {2} = {3}。",
+  "Promoted listing fee = {0} × {1}% = {2}.": "推广刊登费 = {0} × {1}% = {2}。",
+  "Total fees = {0} + {1} = {2}.": "总费用 = {0} + {1} = {2}。",
+  "Net proceeds = {0} − {1} = {2}.": "净收入 = {0} − {1} = {2}。",
+  "Order profit = {0} − {1} item cost − {2} shipping cost = {3}.": "订单利润 = {0} − 商品成本 {1} − 运费成本 {2} = {3}。",
+  "Gross sale = item price + shipping charged = {0} + {1} = {2}.": "总销售额 = 商品价格 + 收取的运费 = {0} + {1} = {2}。",
+  "Platform fees = {0} × ({1}% + {2}%) + {3} fixed + {4} listing = {5}.": "平台费用 = {0} × ({1}% + {2}%) + 固定费用 {3} + 上架费 {4} = {5}。",
+  "Advertising fee = {0} × {1}% = {2}.": "广告费 = {0} × {1}% = {2}。",
+  "Order profit = {0} − {1} product cost − {2} shipping cost = {3}.": "订单利润 = {0} − 产品成本 {1} − 运费成本 {2} = {3}。",
+  "Gross volume = {0} × {1} payments = {2}.": "总额 = {0} × {1} 笔付款 = {2}。",
+  "Total fees = {0} × {1}% + {2} × {3} + {4} other = {5}.": "总费用 = {0} × {1}% + {2} × {3} + 其他 {4} = {5}。",
+  "Net received = {0} − {1} = {2}.": "实收净额 = {0} − {1} = {2}。",
+  "Effective rate = {0} ÷ {1} × 100 = {2}%.": "有效费率 = {0} ÷ {1} × 100 = {2}%。",
+  "Charge to net {0} per payment = ({0} + {1}) ÷ (1 − {2}%) = {3}.": "每笔付款净得 {0} 所需收取的金额 = ({0} + {1}) ÷ (1 − {2}%) = {3}。",
+  "Gross sales = {0} × {1} transactions = {2}.": "销售总额 = {0} × {1} 笔交易 = {2}。",
+  "Processing = {0} × {1}% + {2} × {3} = {4}.": "处理费 = {0} × {1}% + {2} × {3} = {4}。",
+  "Total fees = {0} processing + {1} software + {2} other = {3}.": "总费用 = 处理费 {0} + 软件费 {1} + 其他 {2} = {3}。",
+  "Net after fees = {0} − {1} = {2}.": "扣费后净额 = {0} − {1} = {2}。",
+  "Gross volume = {0} × {1} transactions = {2}.": "总额 = {0} × {1} 笔交易 = {2}。",
+  "Refund and dispute fees = {0} refunds × {1} + {2} disputes × {3} = {4}.": "退款和争议费用 = {0} 次退款 × {1} + {2} 次争议 × {3} = {4}。",
+  "Net received before refunded principal = {0} − {1} = {2}.": "退还本金前的实收净额 = {0} − {1} = {2}。",
+  "Gross sale = {0} + {1} shipping charged = {2}.": "总销售额 = {0} + 收取的运费 {1} = {2}。",
+  "Referral fee = {0} × {1}% = {2}.": "推荐费 = {0} × {1}% = {2}。",
+  "Per-order fees = {0} + {1} + {2} = {3}.": "每单费用 = {0} + {1} + {2} = {3}。",
+  "Advertising = {0} × {1}% = {2}.": "广告 = {0} × {1}% = {2}。",
+  "Total fees = {0} + {1} + {2} = {3}.": "总费用 = {0} + {1} + {2} = {3}。",
+  "Net proceeds before product cost = {0} − {1} = {2}.": "扣除产品成本前的净收入 = {0} − {1} = {2}。",
+  "Product cost = {0} × {1}% = {2}.": "产品成本 = {0} × {1}% = {2}。",
+  "Payment and refund cost = {0} × ({1}% + {2}%) + {3} orders × {4} = {5}.": "支付和退款成本 = {0} × ({1}% + {2}%) + {3} 单 × {4} = {5}。",
+  "Contribution before ads = {0} − {1} − {2} = {3}.": "广告前贡献 = {0} − {1} − {2} = {3}。",
+  "Fixed monthly costs = {0} ads + {1} platform + {2} overhead = {3}.": "每月固定成本 = 广告 {0} + 平台 {1} + 固定开销 {2} = {3}。",
+  "Net profit = {0} − {1} = {2}.": "净利润 = {0} − {1} = {2}。",
+  "Net margin = {0} ÷ {1} × 100 = {2}%.": "净利润率 = {0} ÷ {1} × 100 = {2}%。",
+  "Break-even revenue = {0} ÷ ({1} ÷ {2}) = {3}.": "盈亏平衡收入 = {0} ÷ ({1} ÷ {2}) = {3}。",
+  "Clicks = {0} ÷ {1} = {2}.": "点击数 = {0} ÷ {1} = {2}。",
+  "Conversions = {0} × {1}% = {2}.": "转化数 = {0} × {1}% = {2}。",
+  "Revenue = {0} × {1} = {2}, so ROAS = {2} ÷ {3} = {4}×.": "收入 = {0} × {1} = {2}，因此 ROAS = {2} ÷ {3} = {4}×。",
+  "Contribution per conversion = {0} × {1}% − {2} = {3}.": "每次转化贡献 = {0} × {1}% − {2} = {3}。",
+  "Net profit = {0} × {1} − {2} − {3} overhead = {4}.": "净利润 = {0} × {1} − {2} − 固定开销 {3} = {4}。",
+  "ROI = {0} ÷ ({1} + {2}) × 100 = {3}%.": "投资回报率 = {0} ÷ ({1} + {2}) × 100 = {3}%。",
+  "Break-even CPC = {0}% × {1} = {2}.": "盈亏平衡 CPC = {0}% × {1} = {2}。",
+  "Gross-margin dollars = {0} × {1}% = {2}.": "毛利美元额 = {0} × {1}% = {2}。",
+  "Contribution per order = {0} − {1} payment − {2} fulfillment − {3} returns = {4}.": "每单贡献 = {0} − 支付 {1} − 履约 {2} − 退货 {3} = {4}。",
+  "Break-even ROAS = {0} ÷ {1} = {2}×.": "盈亏平衡 ROAS = {0} ÷ {1} = {2}×。",
+  "Break-even revenue = {0} × {1} = {2}, about {3} orders.": "盈亏平衡收入 = {0} × {1} = {2}，约 {3} 个订单。",
+  "Maximum advertising cost per order = contribution = {0}.": "每单最高广告成本 = 贡献 = {0}。",
+  "Clicks = {0} × {1} × {2} × {3}% = {4}.": "点击数 = {0} × {1} × {2} × {3}% = {4}。",
+  "Revenue = {0} × {1} = {2}.": "收入 = {0} × {1} = {2}。",
+  "Gross profit = {0} × {1}% = {2}.": "毛利 = {0} × {1}% = {2}。",
+  "Campaign cost = {0} × {1} months = {2}.": "活动成本 = {0} × {1} 个月 = {2}。",
+  "ROI = ({0} − {1}) ÷ {1} × 100 = {2}%.": "投资回报率 = ({0} − {1}) ÷ {1} × 100 = {2}%。",
+  "Total investment = {0} × {1} months = {2}.": "总投入 = {0} × {1} 个月 = {2}。",
+  "Conversions = {0} visits × {1} months × {2}% = {3}.": "转化数 = {0} 次访问 × {1} 个月 × {2}% = {3}。",
+  "Total cost = {0} users × {1} × {2} months + {3} + {4} = {5}.": "总成本 = {0} 位用户 × {1} × {2} 个月 + {3} + {4} = {5}。",
+  "Productivity value = {0} users × {1} hours × {2} months × {3} = {4}.": "生产力价值 = {0} 位用户 × {1} 小时 × {2} 个月 × {3} = {4}。",
+  "Gross profit from incremental revenue = {0} × {1}% = {2}.": "增量收入带来的毛利 = {0} × {1}% = {2}。",
+  "Net benefit = {0} + {1} − {2} = {3}.": "净收益 = {0} + {1} − {2} = {3}。",
+  "ROI = {0} ÷ {1} × 100 = {2}%.": "投资回报率 = {0} ÷ {1} × 100 = {2}%。"
  },
  "fil": {
   "Show the steps": "Ipakita ang mga hakbang",
@@ -550,7 +668,66 @@
   "Contribution margin ratio = {0} ÷ {1} × 100 = {2}%.": "Contribution margin ratio = {0} ÷ {1} × 100 = {2}%.",
   "Operating profit = {0} − {1} of fixed costs = {2}.": "Operating profit = {0} − {1} na fixed na gastos = {2}.",
   "Break-even units = {0} ÷ {1} = {2}, rounded up to {3}.": "Mga yunit sa break-even = {0} ÷ {1} = {2}, ni-round up sa {3}.",
-  "The contribution per unit is not positive, so no number of units reaches break-even.": "Hindi positibo ang kontribusyon kada yunit, kaya walang bilang ng yunit ang aabot sa break-even."
+  "The contribution per unit is not positive, so no number of units reaches break-even.": "Hindi positibo ang kontribusyon kada yunit, kaya walang bilang ng yunit ang aabot sa break-even.",
+  "Gross sale = sale price + shipping charged = {0} + {1} = {2}.": "Gross na benta = presyo ng benta + sinisingil na shipping = {0} + {1} = {2}.",
+  "Final value fee = {0} × {1}% + {2} per order = {3}.": "Final value fee = {0} × {1}% + {2} kada order = {3}.",
+  "Promoted listing fee = {0} × {1}% = {2}.": "Promoted listing fee = {0} × {1}% = {2}.",
+  "Total fees = {0} + {1} = {2}.": "Kabuuang bayarin = {0} + {1} = {2}.",
+  "Net proceeds = {0} − {1} = {2}.": "Netong kita = {0} − {1} = {2}.",
+  "Order profit = {0} − {1} item cost − {2} shipping cost = {3}.": "Tubo kada order = {0} − {1} gastos sa item − {2} gastos sa shipping = {3}.",
+  "Gross sale = item price + shipping charged = {0} + {1} = {2}.": "Gross na benta = presyo ng item + sinisingil na shipping = {0} + {1} = {2}.",
+  "Platform fees = {0} × ({1}% + {2}%) + {3} fixed + {4} listing = {5}.": "Bayarin ng platform = {0} × ({1}% + {2}%) + {3} fixed + {4} listing = {5}.",
+  "Advertising fee = {0} × {1}% = {2}.": "Advertising fee = {0} × {1}% = {2}.",
+  "Order profit = {0} − {1} product cost − {2} shipping cost = {3}.": "Tubo kada order = {0} − {1} gastos sa produkto − {2} gastos sa shipping = {3}.",
+  "Gross volume = {0} × {1} payments = {2}.": "Gross na dami = {0} × {1} bayad = {2}.",
+  "Total fees = {0} × {1}% + {2} × {3} + {4} other = {5}.": "Kabuuang bayarin = {0} × {1}% + {2} × {3} + {4} iba pa = {5}.",
+  "Net received = {0} − {1} = {2}.": "Netong natanggap = {0} − {1} = {2}.",
+  "Effective rate = {0} ÷ {1} × 100 = {2}%.": "Epektibong rate = {0} ÷ {1} × 100 = {2}%.",
+  "Charge to net {0} per payment = ({0} + {1}) ÷ (1 − {2}%) = {3}.": "Singil para makakuha ng net na {0} kada bayad = ({0} + {1}) ÷ (1 − {2}%) = {3}.",
+  "Gross sales = {0} × {1} transactions = {2}.": "Gross na benta = {0} × {1} transaksyon = {2}.",
+  "Processing = {0} × {1}% + {2} × {3} = {4}.": "Pagpoproseso = {0} × {1}% + {2} × {3} = {4}.",
+  "Total fees = {0} processing + {1} software + {2} other = {3}.": "Kabuuang bayarin = {0} pagpoproseso + {1} software + {2} iba pa = {3}.",
+  "Net after fees = {0} − {1} = {2}.": "Net matapos ang mga bayarin = {0} − {1} = {2}.",
+  "Gross volume = {0} × {1} transactions = {2}.": "Gross na dami = {0} × {1} transaksyon = {2}.",
+  "Refund and dispute fees = {0} refunds × {1} + {2} disputes × {3} = {4}.": "Bayarin sa refund at dispute = {0} refund × {1} + {2} dispute × {3} = {4}.",
+  "Net received before refunded principal = {0} − {1} = {2}.": "Netong natanggap bago ang na-refund na principal = {0} − {1} = {2}.",
+  "Gross sale = {0} + {1} shipping charged = {2}.": "Gross na benta = {0} + {1} na sinisingil na shipping = {2}.",
+  "Referral fee = {0} × {1}% = {2}.": "Referral fee = {0} × {1}% = {2}.",
+  "Per-order fees = {0} + {1} + {2} = {3}.": "Bayarin kada order = {0} + {1} + {2} = {3}.",
+  "Advertising = {0} × {1}% = {2}.": "Advertising = {0} × {1}% = {2}.",
+  "Total fees = {0} + {1} + {2} = {3}.": "Kabuuang bayarin = {0} + {1} + {2} = {3}.",
+  "Net proceeds before product cost = {0} − {1} = {2}.": "Netong kita bago ang gastos sa produkto = {0} − {1} = {2}.",
+  "Product cost = {0} × {1}% = {2}.": "Gastos sa produkto = {0} × {1}% = {2}.",
+  "Payment and refund cost = {0} × ({1}% + {2}%) + {3} orders × {4} = {5}.": "Gastos sa pagbabayad at refund = {0} × ({1}% + {2}%) + {3} order × {4} = {5}.",
+  "Contribution before ads = {0} − {1} − {2} = {3}.": "Contribution bago ang mga ad = {0} − {1} − {2} = {3}.",
+  "Fixed monthly costs = {0} ads + {1} platform + {2} overhead = {3}.": "Buwanang fixed na gastos = {0} ad + {1} platform + {2} overhead = {3}.",
+  "Net profit = {0} − {1} = {2}.": "Netong tubo = {0} − {1} = {2}.",
+  "Net margin = {0} ÷ {1} × 100 = {2}%.": "Net margin = {0} ÷ {1} × 100 = {2}%.",
+  "Break-even revenue = {0} ÷ ({1} ÷ {2}) = {3}.": "Break-even na kita = {0} ÷ ({1} ÷ {2}) = {3}.",
+  "Clicks = {0} ÷ {1} = {2}.": "Mga click = {0} ÷ {1} = {2}.",
+  "Conversions = {0} × {1}% = {2}.": "Mga conversion = {0} × {1}% = {2}.",
+  "Revenue = {0} × {1} = {2}, so ROAS = {2} ÷ {3} = {4}×.": "Kita = {0} × {1} = {2}, kaya ROAS = {2} ÷ {3} = {4}×.",
+  "Contribution per conversion = {0} × {1}% − {2} = {3}.": "Contribution kada conversion = {0} × {1}% − {2} = {3}.",
+  "Net profit = {0} × {1} − {2} − {3} overhead = {4}.": "Netong tubo = {0} × {1} − {2} − {3} overhead = {4}.",
+  "ROI = {0} ÷ ({1} + {2}) × 100 = {3}%.": "ROI = {0} ÷ ({1} + {2}) × 100 = {3}%.",
+  "Break-even CPC = {0}% × {1} = {2}.": "Break-even CPC = {0}% × {1} = {2}.",
+  "Gross-margin dollars = {0} × {1}% = {2}.": "Dolyar ng gross margin = {0} × {1}% = {2}.",
+  "Contribution per order = {0} − {1} payment − {2} fulfillment − {3} returns = {4}.": "Contribution kada order = {0} − {1} pagbabayad − {2} fulfillment − {3} mga return = {4}.",
+  "Break-even ROAS = {0} ÷ {1} = {2}×.": "Break-even ROAS = {0} ÷ {1} = {2}×.",
+  "Break-even revenue = {0} × {1} = {2}, about {3} orders.": "Break-even na kita = {0} × {1} = {2}, mga {3} order.",
+  "Maximum advertising cost per order = contribution = {0}.": "Pinakamataas na gastos sa advertising kada order = contribution = {0}.",
+  "Clicks = {0} × {1} × {2} × {3}% = {4}.": "Mga click = {0} × {1} × {2} × {3}% = {4}.",
+  "Revenue = {0} × {1} = {2}.": "Kita = {0} × {1} = {2}.",
+  "Gross profit = {0} × {1}% = {2}.": "Gross profit = {0} × {1}% = {2}.",
+  "Campaign cost = {0} × {1} months = {2}.": "Gastos sa campaign = {0} × {1} buwan = {2}.",
+  "ROI = ({0} − {1}) ÷ {1} × 100 = {2}%.": "ROI = ({0} − {1}) ÷ {1} × 100 = {2}%.",
+  "Total investment = {0} × {1} months = {2}.": "Kabuuang puhunan = {0} × {1} buwan = {2}.",
+  "Conversions = {0} visits × {1} months × {2}% = {3}.": "Mga conversion = {0} bisita × {1} buwan × {2}% = {3}.",
+  "Total cost = {0} users × {1} × {2} months + {3} + {4} = {5}.": "Kabuuang gastos = {0} user × {1} × {2} buwan + {3} + {4} = {5}.",
+  "Productivity value = {0} users × {1} hours × {2} months × {3} = {4}.": "Halaga ng productivity = {0} user × {1} oras × {2} buwan × {3} = {4}.",
+  "Gross profit from incremental revenue = {0} × {1}% = {2}.": "Gross profit mula sa karagdagang kita = {0} × {1}% = {2}.",
+  "Net benefit = {0} + {1} − {2} = {3}.": "Netong benepisyo = {0} + {1} − {2} = {3}.",
+  "ROI = {0} ÷ {1} × 100 = {2}%.": "ROI = {0} ÷ {1} × 100 = {2}%."
  }
 };
   function curLang() { return (window.DCHI18N && window.DCHI18N.getLanguage && window.DCHI18N.getLanguage()) || document.documentElement.lang || 'en'; }
@@ -1188,6 +1365,179 @@
     out.push(t('Operating profit = {0} − {1} of fixed costs = {2}.', mo(tot), mo(fx), mo(pf)));
     out.push(pu > 0 ? t('Break-even units = {0} ÷ {1} = {2}, rounded up to {3}.', mo(fx), mo(pu), nf(Math.round(fx / pu * 1e6) / 1e6, 4), nf(be, 0)) : t('The contribution per unit is not positive, so no number of units reaches break-even.'));
     return out;
+  };
+  /* ---- Batch 22: marketplace fee, payment fee and marketing pages ---- */
+  function in0(a) { for (var i = 0; i < a.length; i++) must(a[i] >= 0); }
+  function pc(a) { for (var i = 0; i < a.length; i++) must(a[i] >= 0 && a[i] <= 100); }
+  P['ebay-fee'] = function () {
+    var sp = num('salePrice'), sh = num('shippingCharged'), ic = num('itemCost'), sc = num('shippingCost'), fr = num('finalValueRate'), po = num('perOrderFee'), pr = num('promotedRate');
+    in0([sp, sh, ic, sc, po]); pc([fr, pr]);
+    var g = sp + sh, fv = g * fr / 100 + po, pm2 = sp * pr / 100, tf = fv + pm2, net = g - tf, pf = net - ic - sc;
+    cl2('mainResult', tf); cl2('finalOut', fv); cl2('promoOut', pm2); cl2('netOut', net); cl2('profitOut', pf);
+    return [
+      t('Gross sale = sale price + shipping charged = {0} + {1} = {2}.', mo(sp), mo(sh), mo(g)),
+      t('Final value fee = {0} × {1}% + {2} per order = {3}.', mo(g), nf(fr, 8), mo(po), mo(fv)),
+      t('Promoted listing fee = {0} × {1}% = {2}.', mo(sp), nf(pr, 8), mo(pm2)),
+      t('Total fees = {0} + {1} = {2}.', mo(fv), mo(pm2), mo(tf)),
+      t('Net proceeds = {0} − {1} = {2}.', mo(g), mo(tf), mo(net)),
+      t('Order profit = {0} − {1} item cost − {2} shipping cost = {3}.', mo(net), mo(ic), mo(sc), mo(pf))
+    ];
+  };
+  P['etsy-fee'] = function () {
+    var ip = num('itemPrice'), sh = num('shippingCharged'), ic = num('itemCost'), sc = num('shippingCost'), tr = num('transactionRate'), pr = num('processingRate'), pfx = num('processingFixed'), lf = num('listingFee'), ar = num('adRate');
+    in0([ip, sh, ic, sc, pfx, lf]); pc([tr, pr, ar]);
+    var g = ip + sh, pl = g * (tr + pr) / 100 + pfx + lf, ad = ip * ar / 100, tf = pl + ad, net = g - tf, pf = net - ic - sc;
+    cl2('mainResult', tf); cl2('platformOut', pl); cl2('adsOut', ad); cl2('netOut', net); cl2('profitOut', pf);
+    return [
+      t('Gross sale = item price + shipping charged = {0} + {1} = {2}.', mo(ip), mo(sh), mo(g)),
+      t('Platform fees = {0} × ({1}% + {2}%) + {3} fixed + {4} listing = {5}.', mo(g), nf(tr, 8), nf(pr, 8), mo(pfx), mo(lf), mo(pl)),
+      t('Advertising fee = {0} × {1}% = {2}.', mo(ip), nf(ar, 8), mo(ad)),
+      t('Total fees = {0} + {1} = {2}.', mo(pl), mo(ad), mo(tf)),
+      t('Net proceeds = {0} − {1} = {2}.', mo(g), mo(tf), mo(net)),
+      t('Order profit = {0} − {1} product cost − {2} shipping cost = {3}.', mo(net), mo(ic), mo(sc), mo(pf))
+    ];
+  };
+  P['paypal-fee'] = function () {
+    var am = num('amount'), n = num('transactions'), r = num('rate'), fx = num('fixedFee'), ot = num('otherFees'), tg = num('targetNet');
+    in0([am, n, fx, ot, tg]); pc([r]); must(n > 0 && am * n > 0 && r < 100);
+    var g = am * n, f = g * r / 100 + n * fx + ot, net = g - f, ef = f / g * 100;
+    cl2('mainResult', f); cl2('grossOut', g); cl2('netOut', net); cl2('effectiveOut', r2(ef));
+    var out = [
+      t('Gross volume = {0} × {1} payments = {2}.', mo(am), nf(n, 8), mo(g)),
+      t('Total fees = {0} × {1}% + {2} × {3} + {4} other = {5}.', mo(g), nf(r, 8), nf(n, 8), mo(fx), mo(ot), mo(f)),
+      t('Net received = {0} − {1} = {2}.', mo(g), mo(f), mo(net)),
+      t('Effective rate = {0} ÷ {1} × 100 = {2}%.', mo(f), mo(g), nf(r2(ef), 2))
+    ];
+    if (tg > 0) { var ch = (tg + fx) / (1 - r / 100); cl2('chargeOut', ch); out.push(t('Charge to net {0} per payment = ({0} + {1}) ÷ (1 − {2}%) = {3}.', mo(tg), mo(fx), nf(r, 8), mo(ch))); }
+    return out;
+  };
+  P['square-fee'] = function () {
+    var av = num('averageSale'), n = num('transactions'), r = num('rate'), fx = num('fixedFee'), sw = num('monthlySoftware'), ot = num('otherFees');
+    in0([av, n, fx, sw, ot]); pc([r]); must(av * n > 0);
+    var g = av * n, pr = g * r / 100 + n * fx, tf = pr + sw + ot, net = g - tf, ef = tf / g * 100;
+    cl2('mainResult', tf); cl2('salesOut', g); cl2('processingOut', pr); cl2('netOut', net); cl2('effectiveOut', r2(ef));
+    return [
+      t('Gross sales = {0} × {1} transactions = {2}.', mo(av), nf(n, 8), mo(g)),
+      t('Processing = {0} × {1}% + {2} × {3} = {4}.', mo(g), nf(r, 8), nf(n, 8), mo(fx), mo(pr)),
+      t('Total fees = {0} processing + {1} software + {2} other = {3}.', mo(pr), mo(sw), mo(ot), mo(tf)),
+      t('Net after fees = {0} − {1} = {2}.', mo(g), mo(tf), mo(net)),
+      t('Effective rate = {0} ÷ {1} × 100 = {2}%.', mo(tf), mo(g), nf(r2(ef), 2))
+    ];
+  };
+  P['stripe-fee'] = function () {
+    var am = num('transactionAmount'), n = num('transactions'), r = num('rate'), fx = num('fixedFee'), rt = num('refundedTransactions'), rf = num('refundFee'), ds = num('disputes'), df = num('disputeFee');
+    in0([am, n, fx, rt, rf, ds, df]); pc([r]);
+    var g = am * n, pr = g * r / 100 + n * fx, ex = rt * rf + ds * df, tf = pr + ex, net = g - tf;
+    cl2('mainResult', tf); cl2('processingOut', pr); cl2('extraOut', ex); cl2('grossOut', g); cl2('netOut', net);
+    return [
+      t('Gross volume = {0} × {1} transactions = {2}.', mo(am), nf(n, 8), mo(g)),
+      t('Processing = {0} × {1}% + {2} × {3} = {4}.', mo(g), nf(r, 8), nf(n, 8), mo(fx), mo(pr)),
+      t('Refund and dispute fees = {0} refunds × {1} + {2} disputes × {3} = {4}.', nf(rt, 8), mo(rf), nf(ds, 8), mo(df), mo(ex)),
+      t('Total fees = {0} + {1} = {2}.', mo(pr), mo(ex), mo(tf)),
+      t('Net received before refunded principal = {0} − {1} = {2}.', mo(g), mo(tf), mo(net))
+    ];
+  };
+  P['amazon-seller-fee'] = function () {
+    var sp = num('salePrice'), sh = num('shippingCharged'), rr = num('referralRate'), fu = num('fulfillmentFee'), st = num('storageFee'), ot = num('otherFee'), ar = num('adRate');
+    in0([sp, sh, fu, st, ot]); pc([rr, ar]);
+    var g = sp + sh, rf = g * rr / 100, fx = fu + st + ot, ad = sp * ar / 100, tf = rf + fx + ad, net = g - tf;
+    cl2('mainResult', tf); cl2('referralOut', rf); cl2('fixedOut', fx); cl2('adsOut', ad); cl2('netOut', net);
+    return [
+      t('Gross sale = {0} + {1} shipping charged = {2}.', mo(sp), mo(sh), mo(g)),
+      t('Referral fee = {0} × {1}% = {2}.', mo(g), nf(rr, 8), mo(rf)),
+      t('Per-order fees = {0} + {1} + {2} = {3}.', mo(fu), mo(st), mo(ot), mo(fx)),
+      t('Advertising = {0} × {1}% = {2}.', mo(sp), nf(ar, 8), mo(ad)),
+      t('Total fees = {0} + {1} + {2} = {3}.', mo(rf), mo(fx), mo(ad), mo(tf)),
+      t('Net proceeds before product cost = {0} − {1} = {2}.', mo(g), mo(tf), mo(net))
+    ];
+  };
+  P['shopify-profit'] = function () {
+    var rv = num('monthlyRevenue'), n = num('orders'), cg = num('cogsRate'), pr = num('paymentRate'), fx = num('paymentFixed'), rf = num('refundRate'), ad = num('adSpend'), pl = num('platformApps'), ov = num('otherOverhead');
+    in0([rv, n, fx, ad, pl, ov]); pc([cg, pr, rf]); must(rv > 0);
+    var pc2 = rv * cg / 100, fe = rv * (pr + rf) / 100 + n * fx, co = rv - pc2 - fe, fixd = ad + pl + ov, np = co - fixd, mg = np / rv * 100;
+    cl2('mainResult', np); cl2('contributionOut', co); cl2('feesOut', fe); cl2('marginOut', r2(mg));
+    var out = [
+      t('Product cost = {0} × {1}% = {2}.', mo(rv), nf(cg, 8), mo(pc2)),
+      t('Payment and refund cost = {0} × ({1}% + {2}%) + {3} orders × {4} = {5}.', mo(rv), nf(pr, 8), nf(rf, 8), nf(n, 8), mo(fx), mo(fe)),
+      t('Contribution before ads = {0} − {1} − {2} = {3}.', mo(rv), mo(pc2), mo(fe), mo(co)),
+      t('Fixed monthly costs = {0} ads + {1} platform + {2} overhead = {3}.', mo(ad), mo(pl), mo(ov), mo(fixd)),
+      t('Net profit = {0} − {1} = {2}.', mo(co), mo(fixd), mo(np)),
+      t('Net margin = {0} ÷ {1} × 100 = {2}%.', mo(np), mo(rv), nf(r2(mg), 2))
+    ];
+    if (co > 0) { var be = fixd / (co / rv); cl2('breakEvenOut', be); out.push(t('Break-even revenue = {0} ÷ ({1} ÷ {2}) = {3}.', mo(fixd), mo(co), mo(rv), mo(be))); }
+    return out;
+  };
+  P['ppc-profit'] = function () {
+    var sp = num('adSpend'), cpc = num('averageCpc'), cr = num('conversionRate'), ao = num('averageOrderValue'), gm = num('grossMargin'), vc = num('variableCost'), oh = num('campaignOverhead');
+    in0([sp, ao, vc, oh]); pc([cr, gm]); must(cpc > 0 && sp > 0);
+    var ck = sp / cpc, cv = ck * cr / 100, rv = cv * ao, ro = rv / sp, cpv = ao * gm / 100 - vc, pf = cv * cpv - sp - oh, roi = pf / (sp + oh) * 100, be = cr / 100 * cpv;
+    cl2('mainResult', pf); cl2('revenueOut', rv);
+    var out = [
+      t('Clicks = {0} ÷ {1} = {2}.', mo(sp), mo(cpc), nf(Math.round(ck), 0)),
+      t('Conversions = {0} × {1}% = {2}.', nf(Math.round(ck), 0), nf(cr, 8), nf(Math.round(cv * 10) / 10, 1)),
+      t('Revenue = {0} × {1} = {2}, so ROAS = {2} ÷ {3} = {4}×.', nf(Math.round(cv * 10) / 10, 1), mo(ao), mo(rv), mo(sp), nf(Math.round(ro * 100) / 100, 2)),
+      t('Contribution per conversion = {0} × {1}% − {2} = {3}.', mo(ao), nf(gm, 8), mo(vc), mo(cpv)),
+      t('Net profit = {0} × {1} − {2} − {3} overhead = {4}.', nf(Math.round(cv * 10) / 10, 1), mo(cpv), mo(sp), mo(oh), mo(pf)),
+      t('ROI = {0} ÷ ({1} + {2}) × 100 = {3}%.', mo(pf), mo(sp), mo(oh), nf(r2(roi), 2)),
+      t('Break-even CPC = {0}% × {1} = {2}.', nf(cr, 8), mo(cpv), mo(be))
+    ];
+    return out;
+  };
+  P['break-even-roas'] = function () {
+    var ao = num('averageOrder'), gm = num('grossMargin'), pf = num('paymentFee'), fu = num('fulfillmentCost'), rr = num('returnRate'), bg = num('adBudget');
+    in0([ao, fu, bg]); pc([gm, pf, rr]); must(ao > 0);
+    var gd = ao * gm / 100, pay = ao * pf / 100, ret = ao * rr / 100, co = gd - pay - fu - ret;
+    must(co > 0);
+    var ro = ao / co, rv = bg * ro, od = rv / ao;
+    cl2('mainResult', r2(ro)); cl2('contributionOut', co); cl2('maxCpaOut', co); cl2('revenueOut', rv); cl2('ordersOut', Math.round(od), 0.51);
+    return [
+      t('Gross-margin dollars = {0} × {1}% = {2}.', mo(ao), nf(gm, 8), mo(gd)),
+      t('Contribution per order = {0} − {1} payment − {2} fulfillment − {3} returns = {4}.', mo(gd), mo(pay), mo(fu), mo(ret), mo(co)),
+      t('Break-even ROAS = {0} ÷ {1} = {2}×.', mo(ao), mo(co), nf(r2(ro), 2)),
+      t('Break-even revenue = {0} × {1} = {2}, about {3} orders.', mo(bg), nf(r2(ro), 2), mo(rv), nf(Math.round(od), 0)),
+      t('Maximum advertising cost per order = contribution = {0}.', mo(co))
+    ];
+  };
+  P['email-marketing-roi'] = function () {
+    var sb = num('subscribers'), sn = num('sendsPerMonth'), mn = num('months'), ck = num('clickRate'), cr = num('conversionRate'), ao = num('averageOrder'), gm = num('grossMargin'), mc = num('monthlyCost');
+    in0([sb, sn, mn, ao, mc]); pc([ck, cr, gm]); must(mc * mn > 0);
+    var cl = sb * sn * mn * ck / 100, cv = cl * cr / 100, rv = cv * ao, pf = rv * gm / 100, cs = mc * mn, roi = (pf - cs) / cs * 100;
+    cl2('mainResult', r2(roi)); cl2('revenueOut', rv); cl2('profitOut', pf); cl2('costOut', cs); cl2('conversionOut', Math.round(cv), 0.51);
+    return [
+      t('Clicks = {0} × {1} × {2} × {3}% = {4}.', nf(sb, 8), nf(sn, 8), nf(mn, 8), nf(ck, 8), nf(Math.round(cl), 0)),
+      t('Conversions = {0} × {1}% = {2}.', nf(Math.round(cl), 0), nf(cr, 8), nf(Math.round(cv), 0)),
+      t('Revenue = {0} × {1} = {2}.', nf(Math.round(cv), 0), mo(ao), mo(rv)),
+      t('Gross profit = {0} × {1}% = {2}.', mo(rv), nf(gm, 8), mo(pf)),
+      t('Campaign cost = {0} × {1} months = {2}.', mo(mc), nf(mn, 8), mo(cs)),
+      t('ROI = ({0} − {1}) ÷ {1} × 100 = {2}%.', mo(pf), mo(cs), nf(r2(roi), 2))
+    ];
+  };
+  P['seo-roi'] = function () {
+    var sp = num('monthlySpend'), mn = num('months'), vs = num('monthlyVisits'), cr = num('conversionRate'), ao = num('averageOrder'), gm = num('grossMargin');
+    in0([sp, mn, vs, ao]); pc([cr, gm]); must(sp * mn > 0);
+    var iv = sp * mn, cv = vs * mn * cr / 100, rv = cv * ao, pf = rv * gm / 100, roi = (pf - iv) / iv * 100;
+    cl2('mainResult', Math.round(roi), 0.51); cl2('revenueOut', rv); cl2('profitOut', pf); cl2('costOut', iv); cl2('conversionOut', Math.round(cv), 0.51);
+    return [
+      t('Total investment = {0} × {1} months = {2}.', mo(sp), nf(mn, 8), mo(iv)),
+      t('Conversions = {0} visits × {1} months × {2}% = {3}.', nf(vs, 8), nf(mn, 8), nf(cr, 8), nf(Math.round(cv), 0)),
+      t('Revenue = {0} × {1} = {2}.', nf(Math.round(cv), 0), mo(ao), mo(rv)),
+      t('Gross profit = {0} × {1}% = {2}.', mo(rv), nf(gm, 8), mo(pf)),
+      t('ROI = ({0} − {1}) ÷ {1} × 100 = {2}%.', mo(pf), mo(iv), nf(Math.round(roi), 0))
+    ];
+  };
+  P['crm-roi'] = function () {
+    var us = num('users'), lc = num('licensePerUser'), mn = num('months'), im = num('implementation'), tr = num('training'), hs = num('hoursSaved'), lw = num('loadedWage'), rl = num('revenueLift'), gm = num('grossMargin');
+    in0([us, lc, mn, im, tr, hs, lw, rl]); pc([gm]);
+    var cs = us * lc * mn + im + tr; must(cs > 0);
+    var tm = us * hs * mn * lw, rp = rl * gm / 100, bn = tm + rp, nt = bn - cs, roi = nt / cs * 100;
+    cl2('mainResult', r2(roi)); cl2('costOut', cs); cl2('timeOut', tm); cl2('revenueOut', rp); cl2('netOut', nt);
+    return [
+      t('Total cost = {0} users × {1} × {2} months + {3} + {4} = {5}.', nf(us, 8), mo(lc), nf(mn, 8), mo(im), mo(tr), mo(cs)),
+      t('Productivity value = {0} users × {1} hours × {2} months × {3} = {4}.', nf(us, 8), nf(hs, 8), nf(mn, 8), mo(lw), mo(tm)),
+      t('Gross profit from incremental revenue = {0} × {1}% = {2}.', mo(rl), nf(gm, 8), mo(rp)),
+      t('Net benefit = {0} + {1} − {2} = {3}.', mo(tm), mo(rp), mo(cs), mo(nt)),
+      t('ROI = {0} ÷ {1} × 100 = {2}%.', mo(nt), mo(cs), nf(r2(roi), 2))
+    ];
   };
   var fn = P[slug]; if (!fn) return;
   function render() {
