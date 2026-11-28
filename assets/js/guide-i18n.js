@@ -63,7 +63,7 @@
   ['input', 'click', 'change'].forEach(function (ev) { document.addEventListener(ev, function () { setTimeout(fixInvalid, 30); }, true); });
   var uiTimer = 0, uiRuns = 0; var UIKEYS = ['Save calculator', 'Saved \u2713'], UIBAD = {'I-i-print / PDF': 'I-print / PDF'}, uiBusy = false;
   function fixUi() {
-    if (uiBusy) return; uiBusy = true;
+    if (uiBusy) return; uiBusy = true; var STRV = {"No clicks": ["No clics", "No 次点击"]};
     var l = lang(), all = window.DCH_GUIDE_I18N || {}, d = l === 'en' ? null : all[l];
     document.querySelectorAll('.dch-favorite-btn span:last-child').forEach(function (e) {
       var cur = e.textContent.trim();
@@ -74,11 +74,11 @@
       });
     });
     document.querySelectorAll('.result-list li strong').forEach(function (e) {
-      var cur = e.textContent.trim(); ['Estimate calculated'].forEach(function (k) {
-        var v = [k]; Object.keys(all).forEach(function (g) { if (all[g][k]) v.push(all[g][k]); });
+      var cur = e.textContent.trim(); ['Estimate calculated','Undefined (zero CPC)','Undefined (zero CPA)','Undefined (zero spend)','Not available','No clicks'].forEach(function (k) {
+        var v = [k].concat(STRV[k]||[]); Object.keys(all).forEach(function (g) { if (all[g][k]) v.push(all[g][k]); });
         if (v.indexOf(cur) < 0) return; var t = (d && d[k]) || k; if (cur !== t) e.textContent = t; });
     });
-    var LBL = {'Total interest over full term:': ['Kabuuang Tagal ng interes sa loob ng buo:'], 'Remaining balance after elapsed years:': ['Natitirang balanse pagkatapos ng elapsed Taon:'], 'Paid off after:': [], 'Total interest with the extra payment:': [], 'Interest saved:': [], 'Calculation status:': [], 'Total payments simulated:': []};
+    var LBL = {'Total interest over full term:': ['Kabuuang Tagal ng interes sa loob ng buo:'], 'Remaining balance after elapsed years:': ['Natitirang balanse pagkatapos ng elapsed Taon:'], 'Paid off after:': [], 'Total interest with the extra payment:': [], 'Interest saved:': [], 'Calculation status:': [], 'Total payments simulated:': [],"Clicks from future budget at the same CPC:": ["Clics del presupuesto futuro con el mismo CPC:", "按相同 CPC 计算的未来预算可获点击次数：", "Clicks mula sa hinaharap badyet at ang same CPC:"],"Spend per 100 clicks:": ["Gastar por 100 clics:", "支出每100 点击次数：", "Gastos bawat 100 clicks:"],"Clicks per $1,000 spend:": ["Clics por gasto de $1,000:", "每 1,000 美元支出获得的点击次数：", "Clicks bawat $1,000 gastos:"],"Current total ad spend:": ["Gasto total actual de anuncios:", "当前广告总支出：", "Kasalukuyang Kabuuang ad gastos:"],"Estimated clicks from future impressions:": ["Clics estimados de impresiones futuras:", "未来展示次数预计可带来的点击次数：", "Tinatayang clicks mula sa hinaharap impressions:"],"Estimated spend for future clicks:": ["Gasto estimado para futuros clics:", "未来点击次数的预计支出：", "Tinatayang gastos para sa hinaharap clicks:"],"Clicks per 1,000 impressions:": ["Clics por 1,000 impresiones:", "点击次数每1,000 展示次数：", "Clicks bawat 1,000 impressions:"],"Current impressions per click:": ["Impresiones actuales por clic:", "当前展示次数每次点击：", "Kasalukuyan impressions bawat click:"],"Estimated acquisitions from future budget:": ["Adquisiciones estimadas con cargo al presupuesto futuro:", "未来预算预计可带来的获客数：", "Tinatayang acquisitions mula sa hinaharap badyet:"],"Revenue from current acquisitions:": ["Ingresos de las adquisiciones actuales:", "当前获客带来的收入：", "Kita mula sa kasalukuyan acquisitions:"],"Return on ad spend:": ["Retorno del gasto publicitario:", "广告支出回报率：", "Tubo on ad gastos:"],"Gross value minus ad spend:": ["Valor bruto menos gasto publicitario:", "总价值减去广告支出：", "Kabuuan halaga minus ad gastos:"],"Expected gross profit from all leads:": ["Ganancia bruta esperada de todos los clientes potenciales:", "全部销售线索的预计毛利润：", "Inaasahang kabuuang tubo mula sa lahat ng mga lead:"],"Lead acquisition spend:": ["Gasto en adquisición de clientes potenciales:", "线索获取支出：", "Potensyal na kostumer pagkuha gastos:"],"Estimated net acquisition return:": ["Rentabilidad neta estimada de la adquisición:", "预计获客净回报：", "Tinatayang netong balik mula sa pagkuha:"],"Expected customers won:": ["Los clientes esperados ganaron:", "预期客户胜场：", "Inaasahang mga kostumer won:"],"Contribution margin per unit:": ["Margen de contribución por unidad:", "单位贡献毛利：", "Margin ng ambag bawat yunit:"],"Contribution margin ratio:": ["Relación de margen de contribución:", "贡献毛利比率：", "Margin ng ambag ratio:"],"Estimated operating profit:": ["Beneficio operativo estimado:", "预计运营利润：", "Tinatayang Tubo sa operasyon:"],"Break-even units:": ["Unidades de equilibrio:", "盈亏平衡单位：", "Punto ng pagbawi mga yunit:"]};
     document.querySelectorAll('.result-list li').forEach(function (li) {
       var n = li.firstChild; if (!n || n.nodeType !== 3) return;
       var cur = n.nodeValue.trim();
@@ -134,7 +134,7 @@
     if (loading[l]) { loading[l].push(cb); return; }
     loading[l] = [cb];
     var s = document.createElement('script');
-    s.src = 'assets/js/guide-i18n-' + l + '.js?v=20261211';
+    s.src = 'assets/js/guide-i18n-' + l + '.js?v=20261212';
     s.onload = s.onerror = function () { var q = loading[l]; loading[l] = null; q.forEach(function (f) { f(); }); };
     document.head.appendChild(s);
   }

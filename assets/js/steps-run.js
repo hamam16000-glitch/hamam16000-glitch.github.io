@@ -157,7 +157,36 @@
   "The weeks line shows the 40-week pregnancy length that the model assumes.": "La línea de semanas muestra la duración de embarazo de 40 semanas que supone el modelo.",
   "Add the cycle length to the first day of the last period: {0} + {1} days = {2}. That is the estimated next period.": "Suma la duración del ciclo al primer día de la última menstruación: {0} + {1} días = {2}. Esa es la próxima menstruación estimada.",
   "Count back 14 days from the next period: the estimated ovulation date is {0}.": "Cuenta hacia atrás 14 días desde la próxima menstruación: la fecha estimada de ovulación es {0}.",
-  "The fertile window runs from 5 days before to 1 day after that date: {0} to {1}.": "La ventana fértil va desde 5 días antes hasta 1 día después de esa fecha: del {0} al {1}."
+  "The fertile window runs from 5 days before to 1 day after that date: {0} to {1}.": "La ventana fértil va desde 5 días antes hasta 1 día después de esa fecha: del {0} al {1}.",
+  "Divide the ad spend by the clicks: {0} ÷ {1} = {2} per click.": "Divide el gasto publicitario entre los clics: {0} ÷ {1} = {2} por clic.",
+  "The future budget {0} divided by {1} per click buys about {2} clicks.": "El presupuesto futuro de {0} dividido entre {1} por clic compra unos {2} clics.",
+  "The cost per click is zero, so the budget estimate is undefined.": "El costo por clic es cero, así que la estimación del presupuesto no está definida.",
+  "For 100 clicks: {0} × 100 = {1}.": "Para 100 clics: {0} × 100 = {1}.",
+  "For $1,000 of spend: 1,000 ÷ {0} = about {1} clicks.": "Con $1,000 de gasto: 1,000 ÷ {0} = unos {1} clics.",
+  "Click-through rate = clicks ÷ impressions × 100 = {0} ÷ {1} × 100 = {2}%.": "Tasa de clics = clics ÷ impresiones × 100 = {0} ÷ {1} × 100 = {2}%.",
+  "Applying that rate to {0} future impressions gives {1} clicks.": "Aplicar esa tasa a {0} impresiones futuras da {1} clics.",
+  "Priced at {0} per click, that is {1} of spend.": "Valorados a {0} por clic, son {1} de gasto.",
+  "Per 1,000 impressions: the rate × 10 = {0} clicks.": "Por cada 1,000 impresiones: la tasa × 10 = {0} clics.",
+  "Impressions per click: {0} ÷ {1} = {2}.": "Impresiones por clic: {0} ÷ {1} = {2}.",
+  "There were no clicks, so impressions per click is not defined.": "No hubo clics, así que las impresiones por clic no están definidas.",
+  "Cost per acquisition = {0} ÷ {1} = {2}.": "Costo por adquisición = {0} ÷ {1} = {2}.",
+  "Future acquisitions = {0} ÷ {1} = {2}.": "Adquisiciones futuras = {0} ÷ {1} = {2}.",
+  "The cost per acquisition is zero, so the future count is undefined.": "El costo por adquisición es cero, así que el número futuro no está definido.",
+  "Revenue = {0} acquisitions × {1} = {2}.": "Ingresos = {0} adquisiciones × {1} = {2}.",
+  "Return on ad spend = {0} ÷ {1} = {2}×.": "Retorno de la inversión publicitaria = {0} ÷ {1} = {2}×.",
+  "Spend is zero, so return on ad spend is undefined.": "El gasto es cero, así que el retorno de la inversión publicitaria no está definido.",
+  "Gross value minus ad spend = {0} − {1} = {2}.": "Valor bruto menos gasto publicitario = {0} − {1} = {2}.",
+  "Expected margin per lead = {0} × {1}% × {2}% = {3}.": "Margen esperado por lead = {0} × {1}% × {2}% = {3}.",
+  "Expected total margin = {0} × {1} leads = {2}.": "Margen total esperado = {0} × {1} leads = {2}.",
+  "Lead spend = {0} leads × {1} = {2}.": "Gasto en leads = {0} leads × {1} = {2}.",
+  "Net return = {0} − {1} = {2}.": "Retorno neto = {0} − {1} = {2}.",
+  "Expected customers = {0} leads × {1}% = {2}.": "Clientes esperados = {0} leads × {1}% = {2}.",
+  "Contribution per unit = {0} − {1} = {2}.": "Contribución por unidad = {0} − {1} = {2}.",
+  "Total contribution = {0} × {1} units = {2}.": "Contribución total = {0} × {1} unidades = {2}.",
+  "Contribution margin ratio = {0} ÷ {1} × 100 = {2}%.": "Razón de margen de contribución = {0} ÷ {1} × 100 = {2}%.",
+  "Operating profit = {0} − {1} of fixed costs = {2}.": "Beneficio operativo = {0} − {1} de costos fijos = {2}.",
+  "Break-even units = {0} ÷ {1} = {2}, rounded up to {3}.": "Unidades de equilibrio = {0} ÷ {1} = {2}, redondeado hacia arriba a {3}.",
+  "The contribution per unit is not positive, so no number of units reaches break-even.": "La contribución por unidad no es positiva, así que ningún número de unidades alcanza el equilibrio."
  },
  "zh-CN": {
   "Show the steps": "查看计算步骤",
@@ -310,7 +339,36 @@
   "The weeks line shows the 40-week pregnancy length that the model assumes.": "周数一行显示模型所假定的 40 周孕期长度。",
   "Add the cycle length to the first day of the last period: {0} + {1} days = {2}. That is the estimated next period.": "把周期长度加到末次月经第一天上：{0} + {1} 天 = {2}。这就是预计的下次月经。",
   "Count back 14 days from the next period: the estimated ovulation date is {0}.": "从下次月经倒推 14 天：预计排卵日是 {0}。",
-  "The fertile window runs from 5 days before to 1 day after that date: {0} to {1}.": "受孕窗口从该日期前 5 天到后 1 天：{0} 至 {1}。"
+  "The fertile window runs from 5 days before to 1 day after that date: {0} to {1}.": "受孕窗口从该日期前 5 天到后 1 天：{0} 至 {1}。",
+  "Divide the ad spend by the clicks: {0} ÷ {1} = {2} per click.": "用广告花费除以点击数：{0} ÷ {1} = 每次点击 {2}。",
+  "The future budget {0} divided by {1} per click buys about {2} clicks.": "未来预算 {0} 除以每次点击 {1}，大约可获得 {2} 次点击。",
+  "The cost per click is zero, so the budget estimate is undefined.": "单次点击成本为零，因此预算估算没有定义。",
+  "For 100 clicks: {0} × 100 = {1}.": "100 次点击：{0} × 100 = {1}。",
+  "For $1,000 of spend: 1,000 ÷ {0} = about {1} clicks.": "花费 $1,000：1,000 ÷ {0} = 约 {1} 次点击。",
+  "Click-through rate = clicks ÷ impressions × 100 = {0} ÷ {1} × 100 = {2}%.": "点击率 = 点击数 ÷ 展示次数 × 100 = {0} ÷ {1} × 100 = {2}%。",
+  "Applying that rate to {0} future impressions gives {1} clicks.": "将该比率用于 {0} 次未来展示，得到 {1} 次点击。",
+  "Priced at {0} per click, that is {1} of spend.": "按每次点击 {0} 计价，花费为 {1}。",
+  "Per 1,000 impressions: the rate × 10 = {0} clicks.": "每 1,000 次展示：比率 × 10 = {0} 次点击。",
+  "Impressions per click: {0} ÷ {1} = {2}.": "每次点击所需展示次数：{0} ÷ {1} = {2}。",
+  "There were no clicks, so impressions per click is not defined.": "没有点击，因此每次点击所需展示次数没有定义。",
+  "Cost per acquisition = {0} ÷ {1} = {2}.": "每次获客成本 = {0} ÷ {1} = {2}。",
+  "Future acquisitions = {0} ÷ {1} = {2}.": "未来获客数 = {0} ÷ {1} = {2}。",
+  "The cost per acquisition is zero, so the future count is undefined.": "每次获客成本为零，因此未来数量没有定义。",
+  "Revenue = {0} acquisitions × {1} = {2}.": "收入 = {0} 次获客 × {1} = {2}。",
+  "Return on ad spend = {0} ÷ {1} = {2}×.": "广告支出回报率 = {0} ÷ {1} = {2}×。",
+  "Spend is zero, so return on ad spend is undefined.": "花费为零，因此广告支出回报率没有定义。",
+  "Gross value minus ad spend = {0} − {1} = {2}.": "总价值减去广告花费 = {0} − {1} = {2}。",
+  "Expected margin per lead = {0} × {1}% × {2}% = {3}.": "每条线索的预期利润 = {0} × {1}% × {2}% = {3}。",
+  "Expected total margin = {0} × {1} leads = {2}.": "预期总利润 = {0} × {1} 条线索 = {2}。",
+  "Lead spend = {0} leads × {1} = {2}.": "线索花费 = {0} 条线索 × {1} = {2}。",
+  "Net return = {0} − {1} = {2}.": "净回报 = {0} − {1} = {2}。",
+  "Expected customers = {0} leads × {1}% = {2}.": "预期客户数 = {0} 条线索 × {1}% = {2}。",
+  "Contribution per unit = {0} − {1} = {2}.": "单位贡献 = {0} − {1} = {2}。",
+  "Total contribution = {0} × {1} units = {2}.": "总贡献 = {0} × {1} 个单位 = {2}。",
+  "Contribution margin ratio = {0} ÷ {1} × 100 = {2}%.": "边际贡献率 = {0} ÷ {1} × 100 = {2}%。",
+  "Operating profit = {0} − {1} of fixed costs = {2}.": "营业利润 = {0} − 固定成本 {1} = {2}。",
+  "Break-even units = {0} ÷ {1} = {2}, rounded up to {3}.": "盈亏平衡销量 = {0} ÷ {1} = {2}，向上取整为 {3}。",
+  "The contribution per unit is not positive, so no number of units reaches break-even.": "单位贡献不为正，因此任何销量都无法达到盈亏平衡。"
  },
  "fil": {
   "Show the steps": "Ipakita ang mga hakbang",
@@ -463,7 +521,36 @@
   "The weeks line shows the 40-week pregnancy length that the model assumes.": "Ipinapakita ng linya ng linggo ang 40-linggong haba ng pagbubuntis na ipinapalagay ng modelo.",
   "Add the cycle length to the first day of the last period: {0} + {1} days = {2}. That is the estimated next period.": "Idagdag ang haba ng siklo sa unang araw ng huling regla: {0} + {1} araw = {2}. Iyon ang tinatayang susunod na regla.",
   "Count back 14 days from the next period: the estimated ovulation date is {0}.": "Bilangin paurong ang 14 araw mula sa susunod na regla: ang tinatayang petsa ng obulasyon ay {0}.",
-  "The fertile window runs from 5 days before to 1 day after that date: {0} to {1}.": "Ang fertile window ay mula 5 araw bago hanggang 1 araw pagkatapos ng petsang iyon: {0} hanggang {1}."
+  "The fertile window runs from 5 days before to 1 day after that date: {0} to {1}.": "Ang fertile window ay mula 5 araw bago hanggang 1 araw pagkatapos ng petsang iyon: {0} hanggang {1}.",
+  "Divide the ad spend by the clicks: {0} ÷ {1} = {2} per click.": "Hatiin ang gastos sa ads sa mga click: {0} ÷ {1} = {2} kada click.",
+  "The future budget {0} divided by {1} per click buys about {2} clicks.": "Ang badyet sa hinaharap na {0} na hinati sa {1} kada click ay makakabili ng humigit-kumulang {2} click.",
+  "The cost per click is zero, so the budget estimate is undefined.": "Zero ang gastos kada click, kaya hindi natutukoy ang pagtataya ng badyet.",
+  "For 100 clicks: {0} × 100 = {1}.": "Para sa 100 click: {0} × 100 = {1}.",
+  "For $1,000 of spend: 1,000 ÷ {0} = about {1} clicks.": "Para sa $1,000 na gastos: 1,000 ÷ {0} = humigit-kumulang {1} click.",
+  "Click-through rate = clicks ÷ impressions × 100 = {0} ÷ {1} × 100 = {2}%.": "Click-through rate = mga click ÷ mga impression × 100 = {0} ÷ {1} × 100 = {2}%.",
+  "Applying that rate to {0} future impressions gives {1} clicks.": "Ang paglalapat ng rate na iyon sa {0} impression sa hinaharap ay nagbibigay ng {1} click.",
+  "Priced at {0} per click, that is {1} of spend.": "Sa presyong {0} kada click, ito ay {1} na gastos.",
+  "Per 1,000 impressions: the rate × 10 = {0} clicks.": "Kada 1,000 impression: ang rate × 10 = {0} click.",
+  "Impressions per click: {0} ÷ {1} = {2}.": "Mga impression kada click: {0} ÷ {1} = {2}.",
+  "There were no clicks, so impressions per click is not defined.": "Walang click, kaya hindi natutukoy ang mga impression kada click.",
+  "Cost per acquisition = {0} ÷ {1} = {2}.": "Gastos kada acquisition = {0} ÷ {1} = {2}.",
+  "Future acquisitions = {0} ÷ {1} = {2}.": "Mga acquisition sa hinaharap = {0} ÷ {1} = {2}.",
+  "The cost per acquisition is zero, so the future count is undefined.": "Zero ang gastos kada acquisition, kaya hindi natutukoy ang bilang sa hinaharap.",
+  "Revenue = {0} acquisitions × {1} = {2}.": "Kita = {0} acquisition × {1} = {2}.",
+  "Return on ad spend = {0} ÷ {1} = {2}×.": "Return on ad spend = {0} ÷ {1} = {2}×.",
+  "Spend is zero, so return on ad spend is undefined.": "Zero ang gastos, kaya hindi natutukoy ang return on ad spend.",
+  "Gross value minus ad spend = {0} − {1} = {2}.": "Kabuuang halaga bawas ang gastos sa ads = {0} − {1} = {2}.",
+  "Expected margin per lead = {0} × {1}% × {2}% = {3}.": "Inaasahang margin kada lead = {0} × {1}% × {2}% = {3}.",
+  "Expected total margin = {0} × {1} leads = {2}.": "Inaasahang kabuuang margin = {0} × {1} lead = {2}.",
+  "Lead spend = {0} leads × {1} = {2}.": "Gastos sa lead = {0} lead × {1} = {2}.",
+  "Net return = {0} − {1} = {2}.": "Netong return = {0} − {1} = {2}.",
+  "Expected customers = {0} leads × {1}% = {2}.": "Inaasahang mga customer = {0} lead × {1}% = {2}.",
+  "Contribution per unit = {0} − {1} = {2}.": "Kontribusyon kada yunit = {0} − {1} = {2}.",
+  "Total contribution = {0} × {1} units = {2}.": "Kabuuang kontribusyon = {0} × {1} yunit = {2}.",
+  "Contribution margin ratio = {0} ÷ {1} × 100 = {2}%.": "Contribution margin ratio = {0} ÷ {1} × 100 = {2}%.",
+  "Operating profit = {0} − {1} of fixed costs = {2}.": "Operating profit = {0} − {1} na fixed na gastos = {2}.",
+  "Break-even units = {0} ÷ {1} = {2}, rounded up to {3}.": "Mga yunit sa break-even = {0} ÷ {1} = {2}, ni-round up sa {3}.",
+  "The contribution per unit is not positive, so no number of units reaches break-even.": "Hindi positibo ang kontribusyon kada yunit, kaya walang bilang ng yunit ang aabot sa break-even."
  }
 };
   function curLang() { return (window.DCHI18N && window.DCHI18N.getLanguage && window.DCHI18N.getLanguage()) || document.documentElement.lang || 'en'; }
@@ -1036,6 +1123,72 @@
     ];
   };
 
+  /* ---- Batch 21: money pages ---- */
+  function pm(s) { return pn(String(s).replace(/[^0-9.,\u00a0\u202f\u2212\- ]/g, '')); }
+  function mo(x) { return new Intl.NumberFormat(locale(), {style: 'currency', currency: 'USD', currencyDisplay: 'narrowSymbol', maximumFractionDigits: 2}).format(x); }
+  function nf(x, d) { return Number(x).toLocaleString(locale(), {maximumFractionDigits: d}); }
+  function r2(x) { return Math.round(x * 100) / 100; }
+  function cl2(id, target, tol) { must(Math.abs(pm(plain(id)) - target) <= (tol || 0.006)); }
+  P['cpc'] = function () {
+    var spend = num('adSpend'), clicks = num('clicks'), budget = num('budget'); must(spend >= 0 && clicks > 0 && budget >= 0);
+    var c = spend / clicks;
+    cl2('mainResult', c); cl2('hundredOut', c * 100); cl2('spendOut', spend);
+    if (c > 0) { cl2('futureOut', Math.round(budget / c), 0.51); cl2('thousandOut', Math.round(1000 / c), 0.51); }
+    var out = [t('Divide the ad spend by the clicks: {0} ÷ {1} = {2} per click.', mo(spend), nf(clicks, 8), mo(c))];
+    out.push(c > 0 ? t('The future budget {0} divided by {1} per click buys about {2} clicks.', mo(budget), mo(c), nf(Math.round(budget / c), 0)) : t('The cost per click is zero, so the budget estimate is undefined.'));
+    out.push(t('For 100 clicks: {0} × 100 = {1}.', mo(c), mo(c * 100)));
+    if (c > 0) out.push(t('For $1,000 of spend: 1,000 ÷ {0} = about {1} clicks.', mo(c), nf(Math.round(1000 / c), 0)));
+    return out;
+  };
+  P['ctr'] = function () {
+    var im = num('impressions'), ck = num('clicks'), fu = num('futureImpressions'), cp = num('costPerClick'); must(im > 0 && ck >= 0 && fu >= 0 && cp >= 0 && ck <= im);
+    var r = ck / im * 100, fc = fu * r / 100;
+    cl2('mainResult', r2(r)); cl2('futureOut', Math.round(fc), 0.51); cl2('spendOut', fc * cp); cl2('perThousandOut', Math.round(r * 10 * 10) / 10, 0.051);
+    if (ck > 0) cl2('ratioOut', Math.round(im / ck * 10) / 10, 0.051);
+    var out = [t('Click-through rate = clicks ÷ impressions × 100 = {0} ÷ {1} × 100 = {2}%.', nf(ck, 8), nf(im, 8), nf(r2(r), 2))];
+    out.push(t('Applying that rate to {0} future impressions gives {1} clicks.', nf(fu, 8), nf(Math.round(fc), 0)));
+    out.push(t('Priced at {0} per click, that is {1} of spend.', mo(cp), mo(fc * cp)));
+    out.push(t('Per 1,000 impressions: the rate × 10 = {0} clicks.', nf(Math.round(r * 100) / 10, 1)));
+    out.push(ck > 0 ? t('Impressions per click: {0} ÷ {1} = {2}.', nf(im, 8), nf(ck, 8), nf(Math.round(im / ck * 10) / 10, 1)) : t('There were no clicks, so impressions per click is not defined.'));
+    return out;
+  };
+  P['cpa'] = function () {
+    var spend = num('adSpend'), acq = num('acquisitions'), budget = num('budget'), val = num('averageValue'); must(spend >= 0 && acq > 0 && budget >= 0 && val >= 0);
+    var c = spend / acq, rev = acq * val;
+    cl2('mainResult', c); cl2('revenueOut', rev); cl2('marginOut', rev - spend);
+    if (c > 0) cl2('futureOut', Math.round(budget / c * 10) / 10, 0.051);
+    if (spend > 0) cl2('roasOut', r2(rev / spend));
+    var out = [t('Cost per acquisition = {0} ÷ {1} = {2}.', mo(spend), nf(acq, 8), mo(c))];
+    out.push(c > 0 ? t('Future acquisitions = {0} ÷ {1} = {2}.', mo(budget), mo(c), nf(Math.round(budget / c * 10) / 10, 1)) : t('The cost per acquisition is zero, so the future count is undefined.'));
+    out.push(t('Revenue = {0} acquisitions × {1} = {2}.', nf(acq, 8), mo(val), mo(rev)));
+    out.push(spend > 0 ? t('Return on ad spend = {0} ÷ {1} = {2}×.', mo(rev), mo(spend), nf(r2(rev / spend), 2)) : t('Spend is zero, so return on ad spend is undefined.'));
+    out.push(t('Gross value minus ad spend = {0} − {1} = {2}.', mo(rev), mo(spend), mo(rev - spend)));
+    return out;
+  };
+  P['lead-value'] = function () {
+    var sale = num('averageSale'), mg = num('grossMargin'), cr = num('closeRate'), lead = num('futureLeads'), cpl = num('costPerLead');
+    must(sale >= 0 && mg >= 0 && mg <= 100 && cr >= 0 && cr <= 100 && lead >= 0 && cpl >= 0);
+    var v = sale * mg / 100 * cr / 100, gross = v * lead, sp = lead * cpl, cu = lead * cr / 100;
+    cl2('mainResult', v); cl2('grossOut', gross); cl2('spendOut', sp); cl2('netOut', gross - sp); cl2('customerOut', Math.round(cu * 10) / 10, 0.051);
+    return [
+      t('Expected margin per lead = {0} × {1}% × {2}% = {3}.', mo(sale), nf(mg, 8), nf(cr, 8), mo(v)),
+      t('Expected total margin = {0} × {1} leads = {2}.', mo(v), nf(lead, 8), mo(gross)),
+      t('Lead spend = {0} leads × {1} = {2}.', nf(lead, 8), mo(cpl), mo(sp)),
+      t('Net return = {0} − {1} = {2}.', mo(gross), mo(sp), mo(gross - sp)),
+      t('Expected customers = {0} leads × {1}% = {2}.', nf(lead, 8), nf(cr, 8), nf(Math.round(cu * 10) / 10, 1))
+    ];
+  };
+  P['contribution-margin'] = function () {
+    var pr = num('unitPrice'), vc = num('variableCost'), un = num('unitsSold'), fx = num('fixedCosts'); must(Math.min(pr, vc, un, fx) >= 0);
+    var pu = pr - vc, tot = pu * un, ra = pr ? pu / pr * 100 : 0, pf = tot - fx, be = pu > 0 ? Math.ceil(fx / pu) : NaN;
+    cl2('mainResult', tot); cl2('unitOut', pu); cl2('ratioOut', r2(ra)); cl2('profitOut', pf);
+    if (pu > 0) cl2('breakEvenOut', be, 0.51);
+    var out = [t('Contribution per unit = {0} − {1} = {2}.', mo(pr), mo(vc), mo(pu)), t('Total contribution = {0} × {1} units = {2}.', mo(pu), nf(un, 8), mo(tot))];
+    if (pr) out.push(t('Contribution margin ratio = {0} ÷ {1} × 100 = {2}%.', mo(pu), mo(pr), nf(r2(ra), 2)));
+    out.push(t('Operating profit = {0} − {1} of fixed costs = {2}.', mo(tot), mo(fx), mo(pf)));
+    out.push(pu > 0 ? t('Break-even units = {0} ÷ {1} = {2}, rounded up to {3}.', mo(fx), mo(pu), nf(Math.round(fx / pu * 1e6) / 1e6, 4), nf(be, 0)) : t('The contribution per unit is not positive, so no number of units reaches break-even.'));
+    return out;
+  };
   var fn = P[slug]; if (!fn) return;
   function render() {
     while (box.firstChild) box.removeChild(box.firstChild);
