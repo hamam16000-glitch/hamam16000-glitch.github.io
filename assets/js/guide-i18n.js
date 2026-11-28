@@ -63,7 +63,7 @@
   ['input', 'click', 'change'].forEach(function (ev) { document.addEventListener(ev, function () { setTimeout(fixInvalid, 30); }, true); });
   var uiTimer = 0, uiRuns = 0; var UIKEYS = ['Save calculator', 'Saved \u2713'], UIBAD = {'I-i-print / PDF': 'I-print / PDF'}, uiBusy = false;
   function fixUi() {
-    if (uiBusy) return; uiBusy = true; var STRV = {"No clicks": ["No clics", "No 次点击"]};
+    if (uiBusy) return; uiBusy = true; var STRV = {"No clicks": ["No clics", "No 次点击"], "No positive monthly contribution": ["Sin aportación mensual positiva", "没有为正的月度贡献", "Walang positibong buwanang kontribusyon"], "Cash-flow positive": ["Flujo de caja positivo", "现金流为正", "Positibo ang cash flow"], "No finite runway at current assumptions": ["Sin duración finita con los supuestos actuales", "按当前假设没有有限的可维持时间", "Walang may hangganang runway sa kasalukuyang palagay"], "Undefined (no current liabilities)": ["No definido (sin pasivos corrientes)", "未定义（无流动负债）", "Hindi tinukoy (walang kasalukuyang pananagutan)"]};
     var l = lang(), all = window.DCH_GUIDE_I18N || {}, d = l === 'en' ? null : all[l];
     document.querySelectorAll('.dch-favorite-btn span:last-child').forEach(function (e) {
       var cur = e.textContent.trim();
@@ -74,7 +74,7 @@
       });
     });
     document.querySelectorAll('.result-list li strong').forEach(function (e) {
-      var cur = e.textContent.trim(); ['Estimate calculated','Undefined (zero CPC)','Undefined (zero CPA)','Undefined (zero spend)','Not available','No clicks'].forEach(function (k) {
+      var cur = e.textContent.trim(); ['Estimate calculated','Undefined (zero CPC)','Undefined (zero CPA)','Undefined (zero spend)','Not available','No clicks','No positive monthly contribution','Cash-flow positive','No finite runway at current assumptions','Undefined (no current liabilities)'].forEach(function (k) {
         var v = [k].concat(STRV[k]||[]); Object.keys(all).forEach(function (g) { if (all[g][k]) v.push(all[g][k]); });
         if (v.indexOf(cur) < 0) return; var t = (d && d[k]) || k; if (cur !== t) e.textContent = t; });
     });
