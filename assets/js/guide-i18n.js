@@ -93,6 +93,15 @@
     uiBusy = false;
   }
   if (window.MutationObserver) new MutationObserver(function () { if (uiTimer || uiRuns > 40) return; uiTimer = setTimeout(function () { uiTimer = 0; uiRuns++; fixUi(); }, 60); }).observe(document.documentElement, {childList: true, subtree: true, characterData: true});
+  var _dated0 = dated;
+  var UN = {es: {month: 'mes', hour: 'hora', year: 'año', week: 'semana', day: 'día', months: 'meses', years: 'años', weeks: 'semanas', days: 'días', units: 'unidades', unit: 'unidad'}, 'zh-CN': {month: '月', hour: '小时', year: '年', week: '周', day: '天', months: '个月', years: '年', weeks: '周', days: '天', units: '件', unit: '件'}, fil: {month: 'buwan', hour: 'oras', year: 'taon', week: 'linggo', day: 'araw', months: 'buwan', years: 'taon', weeks: 'linggo', days: 'araw', units: 'yunit', unit: 'yunit'}};
+  dated = function (s, l) {
+    var r = _dated0(s, l); if (r) return r;
+    var u = UN[l]; if (!u) return r; var m;
+    if ((m = s.match(/^(.+?)\s*\/\s*(month|hour|year|week|day)$/))) return l === 'zh-CN' ? m[1] + '/' + u[m[2]] : m[1] + ' / ' + u[m[2]];
+    if ((m = s.match(/^([\d.,]+) (months?|years?|weeks?|days?|units?)$/))) { var w = m[2]; return l === 'zh-CN' ? m[1] + ' ' + u[w] : m[1] + ' ' + (u[w] || w); }
+    return r;
+  };
   function dict(l) { return window.DCH_GUIDE_I18N && window.DCH_GUIDE_I18N[l]; }
   function apply(l) {
     var d = l === 'en' ? null : dict(l), missing = 0, total = 0, missList = [];
@@ -141,6 +150,21 @@
   function run() { var l = lang(); load(l, function () { if (lang() === l) apply(l); }); }
   window.DCHGuideI18N = {units: units, textNodes: textNodes, apply: apply, run: run, lastCoverage: null};
   document.addEventListener('dch:languagechange', run);
+  (function liveResults() {
+    var timer = 0, applying = false, obs = null;
+    function go() {
+      var m = document.querySelector('main'); if (!m || !window.MutationObserver || !document.querySelector('form[data-dch-no-i18n]')) return;
+      obs = new MutationObserver(function () {
+        if (applying || timer) return;
+        timer = setTimeout(function () {
+          timer = 0; var l = lang(); if (l === 'en' || !dict(l)) return;
+          applying = true; try { apply(l); } finally { obs.takeRecords(); applying = false; }
+        }, 120);
+      });
+      obs.observe(m, {childList: true, subtree: true, characterData: true});
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go, {once: true}); else go();
+  }());
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run, {once: true}); else run();
   if (window.DCHI18NLoader && window.DCHI18NLoader.ready) window.DCHI18NLoader.ready.then(run);
 
