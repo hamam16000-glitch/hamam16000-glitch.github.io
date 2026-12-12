@@ -27,6 +27,7 @@
     }
     var NAMES = {snowball: 'Snowball', avalanche: 'Avalanche'};
     function nm(k) { return t(NAMES[k]); }
+    var MAX_ROWS = 10, BASE_ROWS = 3;
     // The payoff model is the one this page has always used: interest is added
     // monthly, every open debt gets its minimum, and the rest of a fixed budget
     // goes to the first debt in the chosen order.
@@ -105,7 +106,13 @@
       else if (a.done && b.done) {
         var di = a.interest - b.interest, dm = a.months - b.months;
         if (Math.abs(di) < 0.005 && dm === 0) msg = t('Both orders give the same result here. That happens when the smallest balance also carries the highest rate, or when the budget clears everything at once.');
-        else if (di > 0) msg = t('On these numbers, avalanche costs {0} less interest and finishes {1}. Snowball clears its first debt in month {2} against month {3} for avalanche.', money(di), dm === 0 ? t('in the same number of months') : (dm === 1 ? t('{0} month sooner', dm) : t('{0} months sooner', dm)), a.cleared[0] ? a.cleared[0].month : 0, b.cleared[0] ? b.cleared[0].month : 0);
+        else if (di > 0) {
+          var sm = a.cleared[0] ? a.cleared[0].month : 0, am = b.cleared[0] ? b.cleared[0].month : 0;
+          var when = dm === 0 ? t('in the same number of months') : (dm === 1 ? t('{0} month sooner', dm) : t('{0} months sooner', dm));
+          msg = sm === am
+            ? t('On these numbers, avalanche costs {0} less interest and finishes {1}. Both orders clear their first debt in month {2}.', money(di), when, sm)
+            : t('On these numbers, avalanche costs {0} less interest and finishes {1}. Snowball clears its first debt in month {2} against month {3} for avalanche.', money(di), when, sm, am);
+        }
         else msg = t('On these numbers, snowball costs {0} less interest, which is unusual. Recheck the rates and minimums you typed.', money(-di));
       } else msg = t('At least one order does not clear the debts within 100 years, so interest is not compared. A larger extra payment or higher minimums would be needed.');
       box.appendChild(el('p', msg, 'dch-note'));
@@ -135,12 +142,130 @@
         box.appendChild(el('h3', t('When each debt disappears'))); box.appendChild(ul);
       }
     }
+    function rowIndexes() {
+      var out = [];
+      for (var i = 1; i <= MAX_ROWS; i++) {
+        if (get('b' + i) && get('r' + i) && get('min' + i)) out.push(i);
+      }
+      return out;
+    }
+    function rowValues(i) {
+      var ids = ['b' + i, 'r' + i, 'min' + i], raw = ids.map(function (id) { return get(id).value.trim(); });
+      if (raw[0] === '' && raw[1] === '' && raw[2] === '') return {blank: true};
+      return {balance: raw[0] === '' ? NaN : Number(raw[0]),
+        rate: raw[1] === '' ? NaN : Number(raw[1]),
+        minimum: raw[2] === '' ? NaN : Number(raw[2])};
+    }
+    function group(labelText, inputId, step) {
+      var wrap = el('div', undefined, 'form-group');
+      var label = el('label', labelText);
+      label.setAttribute('for', inputId);
+      var input = document.createElement('input');
+      input.className = 'form-control';
+      input.id = inputId;
+      input.type = 'number';
+      input.min = '0';
+      input.step = step;
+      input.value = '';
+      wrap.appendChild(label);
+      wrap.appendChild(input);
+      return wrap;
+    }
+    function addRow() {
+      var used = rowIndexes(), next = 0;
+      for (var i = BASE_ROWS + 1; i <= MAX_ROWS; i++) { if (used.indexOf(i) < 0) { next = i; break; } }
+      if (!next) return;
+      var button = get('calculateButton'), card = button && button.parentNode;
+      if (!card) return;
+      var box = el('div', undefined, 'grid-two');
+      box.id = 'debtRow' + next;
+      box.appendChild(group(t('Debt {0} balance ($)', next), 'b' + next, '100'));
+      box.appendChild(group(t('Debt {0} APR (%)', next), 'r' + next, '0.01'));
+      box.appendChild(group(t('Debt {0} minimum payment ($/month)', next), 'min' + next, '0.01'));
+      var remove = el('button', t('Remove debt {0}', next), 'result-action');
+      remove.type = 'button';
+      remove.setAttribute('data-debt-remove', String(next));
+      var holder = el('div', undefined, 'form-group');
+      holder.style.gridColumn = '1 / -1';
+      holder.appendChild(remove);
+      box.appendChild(holder);
+      card.insertBefore(box, get('debtRowActions') || button);
+      ['b' + next, 'r' + next, 'min' + next].forEach(function (id) {
+        get(id).addEventListener('input', function () { if (get('mainResult').textContent === 'Invalid input') get('detailOut').textContent = ''; });
+      });
+      refreshBaseLabels();
+    syncAddButton();
+      var first = get('b' + next);
+      if (first && first.focus) first.focus();
+    }
+    function removeRow(i) {
+      var box = get('debtRow' + i);
+      if (box && box.parentNode) box.parentNode.removeChild(box);
+      syncAddButton();
+    }
+    function syncAddButton() {
+      var button = get('addDebtButton');
+      if (!button) return;
+      var full = rowIndexes().length >= MAX_ROWS;
+      button.disabled = full;
+      button.textContent = full ? t('Maximum of {0} debts', MAX_ROWS) : t('Add another debt');
+    }
+    function refreshBaseLabels() {
+      for (var i = 1; i <= BASE_ROWS; i++) {
+        var label = document.querySelector ? document.querySelector('label[for="min' + i + '"]') : null;
+        if (label) label.textContent = t('Debt {0} minimum payment ($/month)', i);
+      }
+    }
+    function refreshRowLabels() {
+      refreshBaseLabels();
+      rowIndexes().forEach(function (i) {
+        if (i <= BASE_ROWS) return;
+        var box = get('debtRow' + i);
+        if (!box || !box.querySelectorAll) return;
+        var labels = box.querySelectorAll('label');
+        if (labels.length === 3) {
+          labels[0].textContent = t('Debt {0} balance ($)', i);
+          labels[1].textContent = t('Debt {0} APR (%)', i);
+          labels[2].textContent = t('Debt {0} minimum payment ($/month)', i);
+        }
+        var remove = box.querySelector('[data-debt-remove]');
+        if (remove) remove.textContent = t('Remove debt {0}', i);
+      });
+    }
+    var STORE_KEY = 'dch-debt-rows:' + location.pathname;
+    function saveRows() {
+      try {
+        var rows = rowIndexes().map(function (i) {
+          return [get('b' + i).value, get('r' + i).value, get('min' + i).value];
+        });
+        sessionStorage.setItem(STORE_KEY, JSON.stringify({t: Date.now(), rows: rows}));
+      } catch (e) {}
+    }
+    function restoreRows() {
+      var raw = null;
+      try { raw = sessionStorage.getItem(STORE_KEY); sessionStorage.removeItem(STORE_KEY); } catch (e) { return; }
+      if (!raw) return;
+      var data = null;
+      try { data = JSON.parse(raw); } catch (e) { return; }
+      if (!data || !data.rows || !(Date.now() - data.t < 60000)) return;
+      for (var n = data.rows.length; n > BASE_ROWS; n--) addRow();
+      data.rows.forEach(function (values, index) {
+        var i = index + 1;
+        ['b', 'r', 'min'].forEach(function (prefix, k) {
+          var field = get(prefix + i);
+          if (field && values[k] !== undefined) field.value = values[k];
+        });
+      });
+      if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+    }
     var okRun = false;
     function calc() {
       okRun = false;
-      var debts = [];
-      for (var i = 1; i <= 3; i++) {
-        var balance = n('b' + i), rate = n('r' + i), minimum = n('min' + i);
+      var debts = [], rows = rowIndexes();
+      for (var r = 0; r < rows.length; r++) {
+        var i = rows[r], values = rowValues(i);
+        if (values.blank) continue;
+        var balance = values.balance, rate = values.rate, minimum = values.minimum;
         if (![balance, rate, minimum].every(Number.isFinite) || Math.min(balance, rate, minimum) < 0) return fail('Enter nonnegative balances, rates and minimum payments.');
         if (balance > 0) debts.push({id: i, balance: balance, rate: rate, minimum: minimum});
       }
@@ -172,6 +297,23 @@
     ['b1', 'r1', 'b2', 'r2', 'b3', 'r3', 'min1', 'min2', 'min3', 'extra'].forEach(function (id) {
       get(id).addEventListener('input', function () { if (get('mainResult').textContent === 'Invalid input') get('detailOut').textContent = ''; });
     });
+    document.addEventListener('change', function (event) {
+      if (event.target && event.target.id === 'dchLanguageSelect') saveRows();
+    }, true);
+    var cardInputs = get('calculateButton') ? get('calculateButton').parentNode : null;
+    if (cardInputs && cardInputs.addEventListener) {
+      cardInputs.addEventListener('input', function () { saveRows(); });
+    }
+    var addButton = get('addDebtButton');
+    if (addButton) addButton.addEventListener('click', function () { addRow(); });
+    var cardNode = get('calculateButton') ? get('calculateButton').parentNode : null;
+    if (cardNode && cardNode.addEventListener) cardNode.addEventListener('click', function (event) {
+      var target = event.target && event.target.closest ? event.target.closest('[data-debt-remove]') : null;
+      if (!target) return;
+      removeRow(Number(target.getAttribute('data-debt-remove')));
+    });
+    syncAddButton();
+    restoreRows();
     var wrapped = calc;
     function run2() {
       wrapped.apply(this, arguments);
@@ -179,7 +321,7 @@
     }
     get('calculateButton').onclick = run2;
     run2();
-    var relang = function () { var d = get('detailOut'); d.setAttribute('lang', curLang() === 'en' ? 'en' : curLang()); d.setAttribute('data-dch-no-i18n', 'true'); if (okRun) run2(); };
+    var relang = function () { var d = get('detailOut'); d.setAttribute('lang', curLang() === 'en' ? 'en' : curLang()); d.setAttribute('data-dch-no-i18n', 'true'); refreshRowLabels(); syncAddButton(); if (okRun) run2(); };
     document.addEventListener('dch:guideapplied', relang);
   };
 }());
