@@ -1,0 +1,24 @@
+/* Data tables for reference figures, added December 13, 2026. */
+.dch-data-table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0;}
+.dch-data-table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.5;}
+.dch-table-caption{font-weight:700;margin:1rem 0 .3rem;}
+.dch-data-table th,.dch-data-table td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid currentColor;overflow-wrap:anywhere;vertical-align:top;}
+.dch-data-table thead th{font-weight:700;white-space:nowrap;}
+.dch-data-table thead th:first-child{width:1%;}
+.dch-data-table tbody th{font-weight:500;white-space:nowrap;}
+.dch-data-table tbody td{white-space:nowrap;font-variant-numeric:tabular-nums;}
+.dch-data-table.dch-data-text tbody td{white-space:normal;}
+.dch-data-table.dch-data-text thead th:first-child{width:38%;}
+.dch-table-note{font-size:.95rem;opacity:.85;}
+@media (max-width:520px){
+.dch-data-table{font-size:.8rem;}
+.dch-data-table th,.dch-data-table td{padding:.45rem .3rem;}
+.dch-data-table thead th{white-space:normal;}
+.dch-data-table thead th:first-child{white-space:nowrap;width:2.4rem;}
+.dch-data-table.dch-data-text thead th:first-child{width:34%;}
+}
+.calc-byline{margin:.35rem 0 0;font-size:.95rem;opacity:.85;}
+.calc-byline a{color:inherit;}
+.site-intro{max-width:52rem;}
+.site-intro h2{font-size:1.15rem;margin:1.6rem 0 .4rem;}
+.site-intro p{margin:.4rem 0;}
